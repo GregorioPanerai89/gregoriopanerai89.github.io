@@ -172,3 +172,28 @@ h2 {
         padding: 60px 0;
     }
 }
+
+.works-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 40px;
+}
+
+.works-list li {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: baseline;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.works-list span {
+    font-family: monospace;
+    color: var(--muted);
+}
+
+.works-list h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
