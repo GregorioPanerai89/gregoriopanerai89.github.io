@@ -10,7 +10,10 @@
   <link rel="alternate" hreflang="en" href="en/">
   <link rel="stylesheet" href="css/style.css?v=4">
   <script defer src="js/soundcloud.js"></script>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
 </head>
+<script defer src="js/player.js"></script>
+
 <body id="top">
 <a class="skip" href="#main">Vai al contenuto</a>
 <header><div class="wrap nav">
@@ -49,29 +52,28 @@
              src="assets/ritratto.jpg"
              alt="Gregorio Panerai">
     </div>
+<!--
 </section>
   <section id="art"><div class="wrap">
     <div class="section-intro"><h2>Progetti artistici</h2><p>Opere, installazioni, mostre e processi creativi.</p></div>
     <div class="project-grid"><article class="project">
-             <!-- Sostituisci il div qui sotto con: <div class="project-media"><img src="assets/progetto.jpg" alt="Descrizione dell'immagine"></div> -->
              <div class="project-media placeholder"><span>Inserisci una tua immagine</span></div>
              <h3>Titolo progetto artistico</h3><p>[Anno · tecnica · descrizione del progetto.]</p>
            </article><article class="project">
-             <!-- Sostituisci il div qui sotto con: <div class="project-media"><img src="assets/progetto.jpg" alt="Descrizione dell'immagine"></div> -->
              <div class="project-media placeholder"><span>Inserisci una tua immagine</span></div>
              <h3>Titolo secondo progetto</h3><p>[Anno · contesto · materiali · documentazione.]</p>
            </article></div>
   </div></section>
+-->
+
   <section id="research"><div class="wrap">
-    <div class="section-intro"><h2>Ricerca scientifica</h2><p>Domande di ricerca, metodi, collaborazioni e risultati.</p></div>
+    <div class="section-intro"><h2>Sonificazione</h2><p>Domande di ricerca, metodi, collaborazioni e risultati.</p></div>
     <div class="project-grid"><article class="project">
-             <!-- Sostituisci il div qui sotto con: <div class="project-media"><img src="assets/progetto.jpg" alt="Descrizione dell'immagine"></div> -->
              <div class="project-media placeholder"><span>Inserisci una tua immagine</span></div>
-             <h3>Titolo ricerca scientifica</h3><p>[Ambito · metodologia · obiettivi e risultati verificati.]</p>
+             <h3>Multivariable Data Sonification: Solar Activities</h3><p>[Ambito · metodologia · obiettivi e risultati verificati.]</p>
            </article><article class="project">
-             <!-- Sostituisci il div qui sotto con: <div class="project-media"><img src="assets/progetto.jpg" alt="Descrizione dell'immagine"></div> -->
              <div class="project-media placeholder"><span>Inserisci una tua immagine</span></div>
-             <h3>Titolo seconda ricerca</h3><p>[Collaborazioni · contesto · sviluppi e risultati.]</p>
+             <h3>Sonata for Cassiopeia: a Musification Study for Piano and Stars</h3><p>[Collaborazioni · contesto · sviluppi e risultati.]</p>
            </article></div>
   </div></section>
 
@@ -104,37 +106,89 @@
     <p class="work-year">2016</p>
       </li>
 
-            <li>
+<li class="work-card">
     <h3>In Illo Tempore</h3>
     <p class="work-type">acousmatic, multimedia</p>
     <p class="work-year">2015</p>
-      </li>
+<div class="custom-player">
+    <audio preload="metadata">
+        <source src="assets/audio/In_Illo_Tempore.mp3"
+                type="audio/wav">
+    </audio>
 
+    <button class="play-btn" type="button"
+            aria-label="Riproduci">▶</button>
+
+    <span class="current-time">0:00</span>
+
+    <input class="progress" type="range"
+           min="0" max="0" value="0" step="0.1"
+           aria-label="Posizione di riproduzione">
+
+    <span class="duration">--:--</span>
+</div>
+  </li>    
             <li>
     <h3>Migrations</h3>
     <p class="work-type">live electronics for violin</p>
     <p class="work-year">2014</p>
       </li>
 
-            <li>
-    <h3>Keskyion Aurinko</h3>
-    <p class="work-type">acousrmatic, multimedia</p>
-    <p class="work-year">2014</p>
-      </li>
 
-            <li>
+   <li class="work-card">
+    <h3>Keskyion Aurinko</h3>
+    <p class="work-type">acousmatic, multimedia</p>
+    <p class="work-year">2014</p>
+<div class="custom-player">
+    <audio preload="metadata">
+        <source src="assets/audio/Keskyion_Aurinko.mp3"
+                type="audio/wav">
+    </audio>
+
+    <button class="play-btn" type="button"
+            aria-label="Riproduci">▶</button>
+
+    <span class="current-time">0:00</span>
+
+    <input class="progress" type="range"
+           min="0" max="0" value="0" step="0.1"
+           aria-label="Posizione di riproduzione">
+
+    <span class="duration">--:--</span>
+</div>
+  </li>    
+
+  <li class="work-card">
     <h3>Nubibus</h3>
     <p class="work-type">fixed media, acusmatica</p>
     <p class="work-year">2013</p>
-      </li>
+<div class="custom-player">
+    <audio preload="metadata">
+        <source src="assets/audio/nubibus.mp3"
+                type="audio/wav">
+    </audio>
 
-      <div class="sound-slot" data-track="work1" data-title="Titolo brano"><p> link soundcloud</p></div>
+    <button class="play-btn" type="button"
+            aria-label="Riproduci">▶</button>
+
+    <span class="current-time">0:00</span>
+
+    <input class="progress" type="range"
+           min="0" max="0" value="0" step="0.1"
+           aria-label="Posizione di riproduzione">
+
+    <span class="duration">--:--</span>
+</div>
+  </li>
+
+     <!-- <div class="sound-slot" data-track="work1" data-title="Titolo brano"><p> link soundcloud</p></div>-->
     </article><article class="sound-card">
-      <h3>Titolo composizione o playlist</h3><p>[Descrizione del lavoro sonoro e contesto di produzione.]</p>
+      <h3>Festival</h3><p>[lista festival]</p>
       <div class="sound-slot" data-track="work2" data-title="Titolo composizione o playlist"><p>Player SoundCloud in attesa di configurazione.</p></div>
     </article></div>
   </div></section>
 
+<!--
 
 <section id="portfolio">
     <div class="wrap">
@@ -188,17 +242,17 @@
         </ul>
     </div>
 </section>
-
+-->
 
 
 
 
   <section id="publications"><div class="wrap">
     <div class="section-intro"><h2>Pubblicazioni</h2><p>Articoli, testi, contributi e materiali di ricerca.</p></div>
-    <ul class="publications"><li><span>[2023]</span><div><h3>[Sonata for Cassiopeia: A Musification study for Piano and Stars]</h3><p>[Autori · 28th International Conference on Auditory Display - Sonification for the Masses · DOI o URL, se disponibile.]</p></div></li></ul>
+    <ul class="publications"><li><span>2023</span><div><h3>Sonata for Cassiopeia: A Musification study for Piano and Stars</h3><p> 28th International Conference on Auditory Display - Sonification for the Masses · DOI o URL, se disponibile.]</p></div></li></ul>
   </div></section>
   <section id="contact"><div class="wrap">
-    <h2>Contatti</h2><p class="about-copy">[gregorio.panerai@proton.me]</p>
+    <h2>Contatti</h2><p class="about-copy">gregorio.panerai@proton.me</p>
     <!-- Quando vuoi, aggiungi un link: <a href="mailto:...">Email</a> -->
   </div></section>
 </main>
